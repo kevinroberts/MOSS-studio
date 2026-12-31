@@ -1,0 +1,16 @@
+MOSS Studio
+Copyright 2026 Kevin Roberts
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Parts of the web server code in studio.py come from Caramel-2 (https://github.com/naklecha/caramel-2),
+Copyright 2026 Cloudy Softwares Inc. (https://cloudy.so), Apache License 2.0.
+
+studio_common_words.txt lists whole words from the GPT-2 vocabulary by OpenAI
+(https://github.com/openai/gpt-2), released under a modified MIT license.
+
+voices/ holds two synthetic voices. No real person was recorded. narrator.wav is a voice MOSS-TTS v1.5 made
+up; narrator-2.wav was made by MOSS-TTS v1.5 from a clip of the male voice of Caramel-2.
+
+The models are not part of this repository. MOSS-TTS v1.5 and MOSS-Audio-Tokenizer are by OpenMOSS
+(https://huggingface.co/OpenMOSS-Team), Apache License 2.0.
